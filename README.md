@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Merhaba, ben Mert Kadakal
 
-<!--
-**MertKadakal/MertKadakal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Hacettepe Üniversitesi Bilgisayar Mühendisliği öğrencisiyim.  
+💻 Yazılım geliştirme, veri ve mobil uygulama geliştirme ile ilgileniyorum.  
 
-Here are some ideas to get you started:
+## 🔧 Kullandığım Teknolojiler
+- Python, Java, C++, C#
+- ROS, OpenCV
+- Firebase, SQL  
+- Android Studio, VSCode
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Bana ulaş:
+[LinkedIn](https://www.linkedin.com/in/mertkadakal)  
